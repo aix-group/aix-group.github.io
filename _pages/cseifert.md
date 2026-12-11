@@ -3,26 +3,91 @@ permalink: /cseifert/
 title: Prof. Dr. Christin Seifert
 classes: wide
 ---
-## About 
-I am a Full Professor at the Department of Computer Science and Mathematics at the Philipps-University Marburg, Germany and the Hessian Center for Artificial Intelligence.
-I have been excited about all flavors of machine learning for a long time. In particular, I am passionate about bridging the gap between algorithmics and the human. I strongly believe that algorithms should be designed in a way that tightly integrates the user and her mental models of her material world, and the (immaterial) data collected to describe it; Artificial intelligences should be able to explain their reasoning and basis of decision-making to end users — in a way that relates to their physical reality and that they can understand. In consequence, my research is characterised by interdisciplinarity and a broad range of application areas. 
-My core research interests are <a href="research#topic-xai">explainable and user-centric AI</a>, <a href="research#topic-nlp">natural language processing</a>, and <a href="research#topic-ml">machine learning</a>. 
 
-I hold a Ph.D. from the Technical University Graz, Austria (Thesis Topic: Visually Supported Supervised Machine Learning) and a diploma (equiv. M.Sc.) in computer science from the Technical University Chemnitz, Germany.
+I am a Full Professor of Artificial Intelligence at the Department of Computer Science and Mathematics at Philipps University Marburg, Germany, and a member of the Hessian Center for Artificial Intelligence (hessian.AI).
 
-## CV
+Throughout my academic career, I have been fascinated by the interplay between machine learning algorithms and the humans who develop, use, and are affected by them. I believe that AI systems should be designed with an understanding of how people perceive, interpret, and reason about the world. Explanations of algorithmic decisions should not only be technically sound but also meaningful to the people who rely on them.
 
-|          | Position |
-| -------- | ------- |
-| current  | Full Professor, Artificial Intelligence, University of Marburg & Hessian Center for Artificial Intelligence|
-|  |  Guest Associate Professor, Data Science Group, University of Twente, Enschede, Netherlands     |
-| 2020 -- 2023  | Full Professor, Medical Data Science in Oncology, Institute for Artificial Intelligence in Medicine, University of Duisburg-Essen, Essen, Germany |
-| 2018 -- 2020  | Assistant Professor, Data Science Group, University of Twente, Enschede, The Netherlands  |
-| 05 -- 07/2019 | Visiting Researcher, Georgia Institute of Technology, hosted by Ling Liu, Distributed Data Intensive Systems Lab, Atlanta, GA, U.S.|
-|  | Visiting Researcher, Naval Research Laboratory (NRL), hosted by David W. Aha, Navy Center for Applied Research in Artificial Intelligence, Washington, DC, U.S. |
-| 10/2017 -- 02/2018 | Full Professor of Complex and Intelligent Systems Engineering (Interim), University of Passau, Germany |
-| 04 -- 09/2016 | Guest Professor, Faculty of Computer Science, Technical University Dresden, Germany |
-| 2012 -- 2017 | Postdoctoral Researcher and Assistant Professor, Chair of Data Science, University of Passau, Germany. EU FP7 Projects EEXCESS and CODE |
-| 2012 | Ph.D. (Dr. techn.), Institute for Knowledge Management, Technical University Graz, Austria |
-| 2007 -- 2012 | Research Associate, Technical University Graz and Know-Center Graz, Austria. FIT-IT Projekt DYONIPOS, EU FP7 Project Aposdle |
-| 2004 -- 2007 | Research and Project Assistant, Joanneum Research, Graz, Austria. EU FP6 Projects MACS and MOBVIS |
+This perspective has shaped my interdisciplinary research across computer science, information science, and medicine, involving collaborations with researchers from a broad range of disciplines.
+
+[Research](/research/) · [Publications](/publications/) · [ORCID](https://orcid.org/0000-0002-6776-3868)
+
+## Academic Career
+
+<ul class="academic-timeline" role="list">
+  <li class="academic-timeline__entry">
+    <span class="academic-timeline__date">Since 2023</span>
+    <div class="academic-timeline__details">
+      <strong class="academic-timeline__position">Full Professor (W3), Artificial Intelligence</strong>
+      <span class="academic-timeline__institution">Philipps University Marburg &amp; hessian.AI, Germany</span>
+    </div>
+  </li>
+  <li class="academic-timeline__entry">
+    <span class="academic-timeline__date">2020–2025</span>
+    <div class="academic-timeline__details">
+      <strong class="academic-timeline__position">Guest Associate Professor</strong>
+      <span class="academic-timeline__institution">University of Twente, The Netherlands</span>
+    </div>
+  </li>
+  <li class="academic-timeline__entry">
+    <span class="academic-timeline__date">2020–2023</span>
+    <div class="academic-timeline__details">
+      <strong class="academic-timeline__position">Full Professor (W3), Medical Data Science in Oncology</strong>
+      <span class="academic-timeline__institution">University of Duisburg-Essen &amp; University Hospital Essen, Germany</span>
+    </div>
+  </li>
+  <li class="academic-timeline__entry">
+    <span class="academic-timeline__date">2018–2020</span>
+    <div class="academic-timeline__details">
+      <strong class="academic-timeline__position">Assistant Professor, Data Science Group</strong>
+      <span class="academic-timeline__institution">University of Twente, The Netherlands</span>
+    </div>
+  </li>
+  <li class="academic-timeline__entry">
+    <span class="academic-timeline__date">2017–2018</span>
+    <div class="academic-timeline__details">
+      <strong class="academic-timeline__position">Interim Full Professor, Complex and Intelligent Systems</strong>
+      <span class="academic-timeline__institution">University of Passau, Germany</span>
+    </div>
+  </li>
+  <li class="academic-timeline__entry">
+    <span class="academic-timeline__date">2012–2017</span>
+    <div class="academic-timeline__details">
+      <strong class="academic-timeline__position">Postdoctoral Researcher and Assistant Professor</strong>
+      <span class="academic-timeline__institution">Chair of Data Science, University of Passau, Germany</span>
+    </div>
+  </li>
+  <li class="academic-timeline__entry">
+    <span class="academic-timeline__date">2007–2012</span>
+    <div class="academic-timeline__details">
+      <strong class="academic-timeline__position">Research Associate</strong>
+      <span class="academic-timeline__institution">TU Graz and Know-Center Graz, Austria</span>
+    </div>
+  </li>
+  <li class="academic-timeline__entry">
+    <span class="academic-timeline__date">2004–2007</span>
+    <div class="academic-timeline__details">
+      <strong class="academic-timeline__position">Research and Project Assistant</strong>
+      <span class="academic-timeline__institution">Joanneum Research, Graz, Austria</span>
+    </div>
+  </li>
+</ul>
+
+Further academic appointments include research visits at the Georgia Institute of Technology and the US Naval Research Laboratory, a Marie Curie Fellowship in Estonia, and an Eleonore-Trefftz Guest Professorship at TU Dresden.
+
+I hold a Ph.D. (Dr. techn.) from TU Graz, Austria (2012), with a thesis on *Visually Supported Supervised Machine Learning*, and a Diplom in Computer Science (equivalent to M.Sc.) from TU Chemnitz, Germany (2004).
+
+## Academic Leadership and Service
+
+- **Executive Board, hessian.AI** – Coordinator for Young Scientists and Diversity (since 2023)
+- **Executive Board, Marburg Center for Digital Culture and Infrastructure** (since 2024)
+- **Expert Advisory Board, German Medical Association** (since 2026)
+- **Associated Researcher, Dublin Centre of eXplainable Artificial Intelligence** (since 2025)
+
+My academic service also includes conference organisation, peer reviewing, and research funding evaluation.
+
+## Mentoring and Early-Career Development
+
+Supporting early-career researchers is an important part of my academic work. I have supervised and co-supervised doctoral researchers across several European universities, as well as Bachelor's and Master's students. Their work has been recognised with doctoral dissertation awards, thesis prizes, and a university teaching award.
+
+Meet our [team](/team/).

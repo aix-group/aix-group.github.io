@@ -1,0 +1,98 @@
+/* ==========================================================================
+   ACADEMIC CAREER – compact, responsive timeline
+   ========================================================================== */
+
+.page__content .academic-timeline {
+  list-style: none;
+  margin: 0 0 $space-xl;
+  padding: 0;
+  font-size: $font-size-base;
+  line-height: 1.4;
+}
+
+.page__content .academic-timeline__entry {
+  display: grid;
+  grid-template-columns: 6.5rem minmax(0, 1fr);
+  column-gap: $space-sm;
+  margin: 0;
+  padding: 0;
+}
+
+.academic-timeline__date {
+  color: $color-text-muted;
+  font-size: $font-size-sm;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  padding-top: 0.1rem;
+}
+
+.academic-timeline__details {
+  position: relative;
+  border-left: 2px solid $color-border-soft;
+  padding: 0 0 $space-md $space-md;
+}
+
+.academic-timeline__details::before {
+  content: "";
+  position: absolute;
+  top: 0.43em;
+  left: -5px;
+  width: 8px;
+  height: 8px;
+  border-radius: $radius-pill;
+  background: $color-brand-primary;
+}
+
+.academic-timeline__position,
+.academic-timeline__institution {
+  display: block;
+}
+
+.academic-timeline__position {
+  font-weight: $font-weight-semibold;
+  color: $color-text-strong;
+}
+
+.academic-timeline__institution {
+  color: $color-text-muted;
+  font-size: $font-size-sm;
+}
+
+.academic-timeline__entry:last-child .academic-timeline__details {
+  padding-bottom: 0;
+}
+
+@media (max-width: $bp-small) {
+  .page__content .academic-timeline__entry {
+    position: relative;
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: $space-xxs;
+    border-left: 2px solid $color-border-soft;
+    padding: 0 0 $space-md $space-md;
+    margin-left: 4px;
+  }
+
+  .academic-timeline__entry::before {
+    content: "";
+    position: absolute;
+    top: 0.43em;
+    left: -5px;
+    width: 8px;
+    height: 8px;
+    border-radius: $radius-pill;
+    background: $color-brand-primary;
+  }
+
+  .academic-timeline__details {
+    border: 0;
+    padding: 0;
+  }
+
+  .academic-timeline__details::before {
+    display: none;
+  }
+
+  .page__content .academic-timeline__entry:last-child {
+    padding-bottom: 0;
+  }
+}
