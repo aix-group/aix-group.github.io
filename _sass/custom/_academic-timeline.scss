@@ -96,3 +96,17 @@
     padding-bottom: 0;
   }
 }
+
+.academic-timeline--compact .academic-timeline__details {
+  padding-bottom: $space-sm;
+}
+
+@media (max-width: $bp-small) {
+  .academic-timeline--compact .academic-timeline__details {
+    padding-bottom: 0;
+  }
+
+  .page__content .academic-timeline--compact .academic-timeline__entry:not(:last-child) {
+    padding-bottom: $space-sm;
+  }
+}

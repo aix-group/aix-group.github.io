@@ -4,7 +4,7 @@ title: Prof. Dr. Christin Seifert
 classes: wide
 ---
 
-I am a Full Professor of Artificial Intelligence at the Department of Computer Science and Mathematics at Philipps University Marburg, Germany, and a member of the Hessian Center for Artificial Intelligence (hessian.AI).
+I am a Full Professor of Artificial Intelligence at the Department of Computer Science and Mathematics at Philipps-Universät Marburg, Germany, and a member of the Hessian Center for Artificial Intelligence (hessian.AI).
 
 Throughout my academic career, I have been fascinated by the interplay between machine learning algorithms and the humans who develop, use, and are affected by them. I believe that AI systems should be designed with an understanding of how people perceive, interpret, and reason about the world. Explanations of algorithmic decisions should not only be technically sound but also meaningful to the people who rely on them.
 
@@ -19,7 +19,7 @@ This perspective has shaped my interdisciplinary research across computer scienc
     <span class="academic-timeline__date">Since 2023</span>
     <div class="academic-timeline__details">
       <strong class="academic-timeline__position">Full Professor (W3), Artificial Intelligence</strong>
-      <span class="academic-timeline__institution">Philipps University Marburg &amp; hessian.AI, Germany</span>
+      <span class="academic-timeline__institution">Philipps-Universät Marburg &amp; hessian.AI, Germany</span>
     </div>
   </li>
   <li class="academic-timeline__entry">
@@ -79,12 +79,52 @@ I hold a Ph.D. (Dr. techn.) from TU Graz, Austria (2012), with a thesis on *Visu
 
 ## Academic Leadership and Service
 
-- **Executive Board, hessian.AI** – Coordinator for Young Scientists and Diversity (since 2023)
-- **Executive Board, Marburg Center for Digital Culture and Infrastructure** (since 2024)
-- **Expert Advisory Board, German Medical Association** (since 2026)
-- **Associated Researcher, Dublin Centre of eXplainable Artificial Intelligence** (since 2025)
+<ul class="academic-timeline academic-timeline--compact" role="list">
+  <li class="academic-timeline__entry">
+    <span class="academic-timeline__date">Since 2026</span>
+    <div class="academic-timeline__details">
+      <strong class="academic-timeline__position">Chair, <a href="https://www.uni-marburg.de/de/fb12/fachbereich/gremien/ethikkommission">Ethics Committee</a></strong>
+      <span class="academic-timeline__institution">Department of Computer Science and Mathematics, Philipps-Universität Marburg</span>
+    </div>
+  </li>
+  <li class="academic-timeline__entry">
+    <span class="academic-timeline__date">Since 2026</span>
+    <div class="academic-timeline__details">
+      <strong class="academic-timeline__position">Expert Advisory Board – Artificial Intelligence Working Group</strong>
+      <span class="academic-timeline__institution">German Medical Association (Bundesärztekammer)</span>
+    </div>
+  </li>
+  <li class="academic-timeline__entry">
+    <span class="academic-timeline__date">Since 2025</span>
+    <div class="academic-timeline__details">
+      <strong class="academic-timeline__position">Associated Researcher</strong>
+      <span class="academic-timeline__institution"><a href="https://www.tudublin.ie/research-innovation/research/discover-our-research/research-centres/centre-of-explainable-artificial-intelligence/Dublin"> Centre of eXplainable Artificial Intelligence, Dublin, Ireland</a></span>
+    </div>
+  </li>
+  <li class="academic-timeline__entry">
+    <span class="academic-timeline__date">Since 2024</span>
+    <div class="academic-timeline__details">
+      <strong class="academic-timeline__position">Executive Board</strong>
+      <span class="academic-timeline__institution"><a href="https://www.uni-marburg.de/en/mcdci">Marburg Center for Digital Culture and Infrastructure</a> </span>
+    </div>
+  </li>
+  <li class="academic-timeline__entry">
+    <span class="academic-timeline__date">Since 2023</span>
+    <div class="academic-timeline__details">
+      <strong class="academic-timeline__position">Executive Board – Coordinator for Young Scientists and Diversity</strong>
+      <span class="academic-timeline__institution"><a href="https://www.hessian.ai/">hessian.AI, the Hessian Center for Artificial Intelligence</a></span>
+    </div>
+  </li>
+  <li class="academic-timeline__entry">
+    <span class="academic-timeline__date">Since 2023</span>
+    <div class="academic-timeline__details">
+      <strong class="academic-timeline__position"><a href="https://www.uni-marburg.de/de/fb12/fachbereich/beauftragte/studienfachberatung">Academic Advisor for Data Science</a> (B.Sc. and M.Sc.)</strong>
+      <span class="academic-timeline__institution">Department of Computer Science and Mathematics, Philipps-Universität Marburg</span>
+    </div>
+  </li>
+</ul>
 
-My academic service also includes conference organisation, peer reviewing, and research funding evaluation.
+My academic service also includes conference organisation, peer review, and research funding evaluation.
 
 ## Mentoring and Early-Career Development
 
